@@ -15,7 +15,7 @@ export default function Footer() {
           title="Eazy Lend - Get loan, Buy insurance"
         >
           <img 
-            src="/assets/footer-logo-transparent.png" 
+            src="/assets/logo.png" 
             alt="Eazy Lend - Get loan, Buy insurance" 
             className="h-8 xs:h-9 sm:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
           />
