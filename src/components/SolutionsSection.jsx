@@ -59,25 +59,25 @@ const insuranceProducts = [
     id: 'health-insurance',
     title: 'Health Insurance',
     subtitle: 'Comprehensive Health Coverage',
-    image: '/assets/icon-health-hd.jpg',
+    image: '/assets/icon-health-exact.png',
   },
   {
     id: 'life-insurance',
     title: 'Life Insurance',
     subtitle: "Secure Your Family's Future",
-    image: '/assets/icon-life-hd.jpg',
+    image: '/assets/icon-life-exact.png',
   },
   {
     id: 'term-insurance',
     title: 'Term Insurance',
     subtitle: 'Life Coverage for Your Family',
-    image: '/assets/icon-term-hd.jpg',
+    image: '/assets/icon-term-exact.png',
   },
   {
     id: 'vehicle-insurance',
     title: 'Vehicle Insurance',
     subtitle: 'Secure Your Journey',
-    image: '/assets/icon-vehicle-hd.jpg',
+    image: '/assets/icon-vehicle-exact.png',
   },
   {
     id: 'stock-insurance',
@@ -95,7 +95,7 @@ const insuranceProducts = [
     id: 'property-insurance',
     title: 'Property Insurance',
     subtitle: 'Comprehensive Asset Security',
-    image: '/assets/icon-property-hd.jpg',
+    image: '/assets/icon-property-exact.png',
   },
 ];
 
@@ -310,7 +310,7 @@ const serviceModalDetails = {
     title: 'Health Insurance',
     badge: 'Cashless Hospitalization Across India',
     subtitle: 'Comprehensive medical protection • Complete plans, benefits & documents',
-    image: '/assets/icon-health-hd.jpg',
+    image: '/assets/icon-health-exact.png',
     applyLabel: 'Get Health Insurance Quote',
     guidance: 'Protect your family against rising medical costs. Our Puducherry advisors are ready to assist.',
     card1: {
@@ -370,7 +370,7 @@ const serviceModalDetails = {
     title: 'Life Insurance',
     badge: 'High Sum Assured Protection',
     subtitle: "Secure your family's financial future • Complete plans, benefits & documents",
-    image: '/assets/icon-life-hd.jpg',
+    image: '/assets/icon-life-exact.png',
     applyLabel: 'Get Life Insurance Quote',
     guidance: "Safeguard your loved ones' dreams. Our Puducherry advisors are ready to help you choose the ideal plan.",
     card1: {
@@ -430,7 +430,7 @@ const serviceModalDetails = {
     title: 'Term Insurance',
     badge: 'Pure High-Cover Life Protection',
     subtitle: 'Maximum financial security for family at nominal premiums • Complete plans, benefits & documents',
-    image: '/assets/icon-term-hd.jpg',
+    image: '/assets/icon-term-exact.png',
     applyLabel: 'Get Term Insurance Quote',
     guidance: 'Ensure your family is financially secure. Our Puducherry advisors are ready to help you find the highest cover at lowest rates.',
     card1: {
@@ -490,7 +490,7 @@ const serviceModalDetails = {
     title: 'Vehicle Insurance',
     badge: 'Instant Policy Issuance & Cashless Claims',
     subtitle: 'Comprehensive coverage for 2-wheelers, 4-wheelers & commercial fleets • Complete plans, benefits & documents',
-    image: '/assets/icon-vehicle-hd.jpg',
+    image: '/assets/icon-vehicle-exact.png',
     applyLabel: 'Get Vehicle Insurance Quote',
     guidance: 'Drive with complete peace of mind. Our Puducherry advisors are ready to assist with instant policy generation.',
     card1: {
@@ -672,7 +672,7 @@ const serviceModalDetails = {
     title: 'Property Insurance',
     badge: 'Residential & Commercial Asset Shield',
     subtitle: 'Comprehensive physical protection for buildings, homes & contents • Complete plans, benefits & documents',
-    image: '/assets/icon-property-hd.jpg',
+    image: '/assets/icon-property-exact.png',
     applyLabel: 'Get Property Insurance Quote',
     guidance: 'Preserve your valuable real estate assets. Our Puducherry advisors are ready to customize structural and contents coverage.',
     card1: {
