@@ -26,7 +26,7 @@ export default function Hero() {
               el.scrollIntoView({ behavior: 'smooth' });
             }
           }}
-          className="absolute left-[6.5%] bottom-[17%]
+          className="absolute left-[6.5%] bottom-[11%]
           inline-flex items-center justify-center gap-1.5 sm:gap-2.5 md:gap-3
           px-3.5 py-1.5 xs:px-4 xs:py-2 sm:px-5 sm:py-2.5 md:px-7 md:py-3.5
           rounded-full

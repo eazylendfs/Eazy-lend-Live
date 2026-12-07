@@ -416,7 +416,7 @@ export default function FreeConsultation() {
                     </div>
 
                     {/* Row 4: Submit Button */}
-                    <div className="pt-0.5">
+                    <div className="pt-1.5">
                       <button
                         type="submit"
                         disabled={isSubmitting}
