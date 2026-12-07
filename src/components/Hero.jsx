@@ -4,7 +4,7 @@ import { Phone, ArrowRight } from 'lucide-react';
 
 export default function Hero() {
   return (
-    <section className="relative w-full overflow-hidden bg-[#fafbfb] border-b border-gray-100/60">
+    <section className="relative w-full overflow-hidden bg-[#fafbfb]">
 
       <div className="relative w-full">
 
@@ -12,7 +12,7 @@ export default function Hero() {
         <img
           src="/assets/Eazy Lend Financial Guidance Banner Original.png"
           alt="Eazy Lend - Financial Guidance"
-          className="w-full h-auto max-h-[460px] md:max-h-[500px] lg:max-h-[540px] xl:max-h-[610px] object-cover object-center block select-none"
+          className="w-full h-auto max-h-[480px] md:max-h-[520px] lg:max-h-[560px] xl:max-h-[640px] object-cover object-center block select-none"
           loading="eager"
         />
 
@@ -48,6 +48,9 @@ export default function Hero() {
         </a>
 
       </div>
+
+      {/* Full-width green bottom accent line */}
+      <div className="w-full h-3 sm:h-3.5 md:h-4 bg-[#004737]" />
     </section>
   );
 }
