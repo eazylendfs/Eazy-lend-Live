@@ -10,7 +10,8 @@ import {
   ShieldCheck,
   HeartHandshake,
   Users,
-  Send
+  Send,
+  MessageSquare
 } from 'lucide-react';
 
 const serviceGroups = [
@@ -46,7 +47,8 @@ export default function FreeConsultation() {
   const [formData, setFormData] = useState({
     name: '',
     phone: '',
-    service: null
+    service: null,
+    message: ''
   });
 
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
@@ -103,7 +105,8 @@ export default function FreeConsultation() {
     setFormData({
       name: '',
       phone: '',
-      service: null
+      service: null,
+      message: ''
     });
     setIsSubmitted(false);
   };
@@ -400,7 +403,19 @@ export default function FreeConsultation() {
                       )}
                     </div>
 
-                    {/* Row 3: Submit Button */}
+                    {/* Row 3: Message Box */}
+                    <div className="relative flex items-start bg-white rounded-lg border border-gray-200/90 shadow-2xs focus-within:border-[#004737] focus-within:ring-1 focus-within:ring-[#004737]/20 transition-all">
+                      <MessageSquare className="w-3.5 h-3.5 text-gray-400 ml-2.5 mr-1.5 mt-2.5 flex-shrink-0 pointer-events-none" />
+                      <textarea
+                        rows={2}
+                        value={formData.message}
+                        onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+                        placeholder="Your Message (Optional)"
+                        className="w-full py-2 pr-2.5 bg-transparent text-xs text-gray-800 placeholder-gray-400 focus:outline-none resize-none leading-snug"
+                      />
+                    </div>
+
+                    {/* Row 4: Submit Button */}
                     <div className="pt-0.5">
                       <button
                         type="submit"
@@ -422,15 +437,18 @@ export default function FreeConsultation() {
                   </form>
                 ) : (
                   /* Clean Success State */
-                  <div className="py-4 text-center flex flex-col items-center">
-                    <div className="w-9 h-9 rounded-full bg-[#e8f5ec] text-[#004737] flex items-center justify-center mb-2 shadow-2xs">
+                  <div className="py-4 text-center flex flex-col items-center animate-in fade-in-50 duration-200">
+                    <div className="w-10 h-10 rounded-full bg-[#004737] text-white flex items-center justify-center mb-2.5 shadow-sm">
                       <Check className="w-5 h-5 stroke-[3]" />
                     </div>
-                    <h5 className="text-sm font-bold text-[#004737] mb-0.5">
+                    <span className="inline-block text-[10px] font-bold uppercase tracking-wider text-[#004737] bg-white border border-[#cfe7d8] px-2.5 py-0.5 rounded-full mb-1.5 shadow-2xs">
+                      Sent Successfully
+                    </span>
+                    <h5 className="text-sm font-bold text-[#004737] mb-1">
                       Thank you, {formData.name}!
                     </h5>
                     <p className="text-[11px] text-gray-600 max-w-xs mx-auto mb-3 leading-relaxed">
-                      Your request has been received. Our Puducherry advisor will call you at{' '}
+                      Your message has been sent successfully{formData.service ? <> for <span className="font-semibold text-[#004737]">{formData.service.name}</span></> : ''}. Our Puducherry advisor will call you at{' '}
                       <span className="font-bold text-[#004737]">+91 {formData.phone}</span> shortly.
                     </p>
                     <button

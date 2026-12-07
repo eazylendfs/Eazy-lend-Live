@@ -42,7 +42,7 @@ export default function Hero() {
         >
           <Phone className="w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5 text-white fill-white" />
 
-          <span>Talk to an Advisor</span>
+          <span>Get a Free Consultation</span>
 
           <ArrowRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 md:w-5 md:h-5" />
         </a>
