@@ -98,18 +98,9 @@ export default function FreeConsultation() {
     e.preventDefault();
     if (!formData.name || !formData.phone) return;
 
-    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
-    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
-    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
-
-    if (
-      !serviceId || serviceId === 'your_service_id' ||
-      !templateId || templateId === 'your_template_id' ||
-      !publicKey || publicKey === 'your_public_key'
-    ) {
-      setSubmitError('EmailJS is not configured yet. Please add your Service ID, Template ID, and Public Key in .env.');
-      return;
-    }
+    const serviceId = 'service_w8htv4q';
+    const templateId = 'template_yeod6k5';
+    const publicKey = '9xh2Zn5ZyQndQnYN3';
 
     setIsSubmitting(true);
     setSubmitError('');
