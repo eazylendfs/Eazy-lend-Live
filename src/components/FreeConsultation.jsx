@@ -284,8 +284,10 @@ export default function FreeConsultation() {
                         <input
                           type="text"
                           required
+                          pattern="[A-Za-z\s]+"
+                          title="Please enter alphabetic characters only"
                           value={formData.name}
-                          onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+                          onChange={(e) => setFormData({ ...formData, name: e.target.value.replace(/[^a-zA-Z\s]/g, '') })}
                           placeholder="Your Name"
                           className="w-full py-2 pr-2.5 bg-transparent text-xs text-gray-800 placeholder-gray-400 focus:outline-none"
                         />

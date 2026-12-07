@@ -50,7 +50,7 @@ export default function Hero() {
       </div>
 
       {/* Full-width green bottom accent line */}
-      <div className="w-full h-3 sm:h-3.5 md:h-4 bg-[#004737]" />
+      <div className="w-full h-1 sm:h-1.5 bg-[#004737]" />
     </section>
   );
 }
