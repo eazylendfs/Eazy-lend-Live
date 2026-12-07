@@ -122,8 +122,8 @@ export default function AboutUs() {
                     <span>Trust</span>
                     <span className="text-gray-300">|</span>
                     <span>Transparency</span>
-                    <span className="text-gray-300">|</span>
-                    <span>our values</span>
+                 
+                    
                     <span className="text-gray-300">|</span>
                     <span>Long-term Support</span>
                   </p>

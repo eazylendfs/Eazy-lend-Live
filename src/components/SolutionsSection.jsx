@@ -780,8 +780,8 @@ export default function SolutionsSection() {
           </p>
         </div>
 
-        {/* ================= 2. TWO SIDE-BY-SIDE PANELS (Equal 50/50 balance) ================= */}
-        <div className="flex flex-col lg:flex-row gap-4 sm:gap-5 lg:gap-5 xl:gap-6 items-stretch w-full">
+        {/* ================= 2. TWO SIDE-BY-SIDE PANELS (Equal 50/50 balance, independent heights) ================= */}
+        <div className="flex flex-col lg:flex-row gap-4 sm:gap-5 lg:gap-5 xl:gap-6 items-start w-full">
           
           {/* ================= LOANS PANEL (4 in row, View All expandable) ================= */}
           <div 
