@@ -1,4 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
+import emailjs from '@emailjs/browser';
 import { 
   User, 
   Phone, 
@@ -56,6 +57,7 @@ export default function FreeConsultation() {
 
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [submitError, setSubmitError] = useState('');
 
   // Close dropdown on outside click
   useEffect(() => {
@@ -90,15 +92,46 @@ export default function FreeConsultation() {
     setIsDropdownOpen(false);
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.name || !formData.phone) return;
-    
+
+    const serviceId = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+    const templateId = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+    const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+
+    if (
+      !serviceId || serviceId === 'your_service_id' ||
+      !templateId || templateId === 'your_template_id' ||
+      !publicKey || publicKey === 'your_public_key'
+    ) {
+      setSubmitError('EmailJS is not configured yet. Please add your Service ID, Template ID, and Public Key in .env.');
+      return;
+    }
+
     setIsSubmitting(true);
-    setTimeout(() => {
-      setIsSubmitting(false);
+    setSubmitError('');
+
+    try {
+      await emailjs.send(
+        serviceId,
+        templateId,
+        {
+          from_name: formData.name.trim(),
+          phone: formData.phone,
+          service: formData.service?.name || 'Not specified',
+          message: formData.message.trim() || 'No message provided',
+          to_email: 'eazylend.fs@gmail.com',
+        },
+        publicKey
+      );
       setIsSubmitted(true);
-    }, 500);
+    } catch (err) {
+      console.error('EmailJS error:', err);
+      setSubmitError('Could not send your message. Please try again or call us directly.');
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   const handleReset = () => {
@@ -108,6 +141,7 @@ export default function FreeConsultation() {
       service: null,
       message: ''
     });
+    setSubmitError('');
     setIsSubmitted(false);
   };
 
@@ -416,6 +450,13 @@ export default function FreeConsultation() {
                         className="w-full py-2 pr-2.5 bg-transparent text-xs text-gray-800 placeholder-gray-400 focus:outline-none resize-none leading-snug"
                       />
                     </div>
+
+                    {/* Error Message */}
+                    {submitError && (
+                      <p className="text-[11px] text-red-600 bg-red-50 border border-red-200 rounded-lg px-2.5 py-1.5 leading-snug">
+                        {submitError}
+                      </p>
+                    )}
 
                     {/* Row 4: Submit Button */}
                     <div className="pt-1.5">
