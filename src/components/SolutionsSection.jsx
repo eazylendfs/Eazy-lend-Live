@@ -37,8 +37,14 @@ const loanProducts = [
   {
     id: 'working-capital',
     title: 'Working Capital',
-    subtitle: 'OD / CC / UCL for Your Business',
+    subtitle: 'OD / CC for Your Business',
     image: '/assets/icon-capital-hd.jpg',
+  },
+  {
+    id: 'cl-ucl',
+    title: 'CL / UCL',
+    subtitle: 'Credit Line & Unsecured Credit',
+    image: '/assets/icon-cl-ucl-hd.jpg',
   },
 ];
 
@@ -211,7 +217,7 @@ const serviceModalDetails = {
   'working-capital': {
     id: 'working-capital',
     title: 'Working Capital',
-    badge: 'OD / CC / UCL Facilities',
+    badge: 'OD / CC Facilities',
     subtitle: 'Fuel your daily business operations • Complete details, criteria & documents',
     image: '/assets/icon-capital-hd.jpg',
     applyLabel: 'Apply for Working Capital',
@@ -236,6 +242,35 @@ const serviceModalDetails = {
       'Business registration: Partnership Deed / MOA & AOA / MSME Udyam Certificate',
       'Sanction letters of existing loan/OD/CC facilities (if applicable)',
       'Property collateral documents or stock statements (as per lender requirement)'
+    ]
+  },
+  'cl-ucl': {
+    id: 'cl-ucl',
+    title: 'CL / UCL',
+    badge: 'Credit Line & Unsecured Credit',
+    subtitle: 'Instant revolving credit limits • Complete details, criteria & documents',
+    image: '/assets/icon-cl-ucl-hd.jpg',
+    applyLabel: 'Apply for CL / UCL',
+    guidance: 'Need flexible revolving credit? Our Puducherry advisors are ready to assist with quick CL / UCL approval.',
+    benefits: [
+      'Revolving Credit Line (CL) & Unsecured Credit Line (UCL) options',
+      'Zero collateral required for eligible UCL business & professional limits',
+      'Draw funds anytime up to the approved limit and pay interest only on usage',
+      'Fast digital sanction with minimal documentation and flexible repayment'
+    ],
+    eligibility: [
+      'MSMEs, traders, professionals & self-employed business owners',
+      'Minimum 2 years of stable business or professional track record',
+      'Healthy banking turnover and active current/savings account history',
+      'CIBIL score of 700+ preferred with clean repayment track'
+    ],
+    documents: [
+      'Basic KYC (Applicant & Co-applicant): Aadhaar, PAN',
+      'Bank account statement (last 6 to 12 months) - Current / Savings',
+      'Last 2 years ITR with computation & financials',
+      'GST registration certificate & GST returns (last 12 months)',
+      'Business registration / MSME Udyam Certificate',
+      'Recent passport size photograph'
     ]
   },
   'health-insurance': {

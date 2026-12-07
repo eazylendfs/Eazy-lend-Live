@@ -22,7 +22,8 @@ const serviceGroups = [
       { id: 'personal-loan', name: 'Personal Loan', image: '/assets/icon-personal-laptop-hd.jpg', desc: 'Easy access to personal funds' },
       { id: 'business-loan', name: 'Business Loan', image: '/assets/icon-business-hd.jpg', desc: 'Scale business ambitions' },
       { id: 'mortgage-loan', name: 'Mortgage Loan', image: '/assets/icon-mortgage-hd.jpg', desc: 'Secured property financing' },
-      { id: 'working-capital', name: 'Working Capital', image: '/assets/icon-capital-hd.jpg', desc: 'OD / CC / UCL for your business' }
+      { id: 'working-capital', name: 'Working Capital', image: '/assets/icon-capital-hd.jpg', desc: 'OD / CC for your business' },
+      { id: 'cl-ucl', name: 'CL / UCL', image: '/assets/icon-cl-ucl-hd.jpg', desc: 'Credit line & unsecured credit' }
     ]
   },
   {
