@@ -12,7 +12,8 @@ import {
   HeartHandshake,
   Users,
   Send,
-  MessageSquare
+  MessageSquare,
+  IndianRupee
 } from 'lucide-react';
 
 const serviceGroups = [
@@ -49,6 +50,7 @@ export default function FreeConsultation() {
     name: '',
     phone: '',
     service: null,
+    amount: '',
     message: ''
   });
 
@@ -120,6 +122,7 @@ export default function FreeConsultation() {
           from_name: formData.name.trim(),
           phone: formData.phone,
           service: formData.service?.name || 'Not specified',
+          amount: formData.amount ? `₹${formData.amount}` : 'Not specified',
           message: formData.message.trim() || 'No message provided',
           to_email: 'eazylend.fs@gmail.com',
         },
@@ -139,6 +142,7 @@ export default function FreeConsultation() {
       name: '',
       phone: '',
       service: null,
+      amount: '',
       message: ''
     });
     setSubmitError('');
@@ -343,8 +347,9 @@ export default function FreeConsultation() {
 
                     </div>
 
-                    {/* Row 2: Select Service dropdown */}
-                    <div className="relative z-30" ref={dropdownRef}>
+                    {/* Row 2: Select Service dropdown & Loan Amount side-by-side */}
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                      <div className="relative z-30" ref={dropdownRef}>
                       <button
                         type="button"
                         onClick={() => setIsDropdownOpen(!isDropdownOpen)}
@@ -437,6 +442,20 @@ export default function FreeConsultation() {
                           ))}
                         </div>
                       )}
+                      </div>
+
+                      {/* Loan Amount */}
+                      <div className="relative flex items-center bg-white rounded-lg border border-gray-200/90 shadow-2xs focus-within:border-[#004737] focus-within:ring-1 focus-within:ring-[#004737]/20 transition-all">
+                        <IndianRupee className="w-3.5 h-3.5 text-gray-400 ml-2.5 mr-1.5 flex-shrink-0 pointer-events-none" />
+                        <input
+                          type="text"
+                          inputMode="numeric"
+                          value={formData.amount}
+                          onChange={(e) => setFormData({ ...formData, amount: e.target.value.replace(/\D/g, '') })}
+                          placeholder="Loan Amount"
+                          className="w-full py-2 pr-2.5 bg-transparent text-xs text-gray-800 placeholder-gray-400 focus:outline-none"
+                        />
+                      </div>
                     </div>
 
                     {/* Row 3: Message Box */}
