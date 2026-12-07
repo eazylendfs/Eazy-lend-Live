@@ -18,12 +18,13 @@ const serviceGroups = [
     category: 'Loans',
     badgeColor: 'bg-[#e6f4ed] text-[#004737]',
     items: [
-      { id: 'home-loan', name: 'Home Loan', image: '/assets/icon-home-hd.jpg', desc: 'Fulfill dream of a home' },
-      { id: 'personal-loan', name: 'Personal Loan', image: '/assets/icon-personal-laptop-hd.jpg', desc: 'Easy access to personal funds' },
-      { id: 'business-loan', name: 'Business Loan', image: '/assets/icon-business-hd.jpg', desc: 'Scale business ambitions' },
-      { id: 'mortgage-loan', name: 'Mortgage Loan', image: '/assets/icon-mortgage-hd.jpg', desc: 'Secured property financing' },
-      { id: 'working-capital', name: 'Working Capital', image: '/assets/icon-capital-hd.jpg', desc: 'OD / CC for your business' },
-      { id: 'cl-ucl', name: 'CL / UCL', image: '/assets/icon-cl-ucl-hd.jpg', desc: 'Credit line & unsecured credit' }
+      { id: 'home-loan', name: 'Home Loan', image: '/assets/icon-home-exact.png', desc: 'Fulfill dream of a home' },
+      { id: 'personal-loan', name: 'Personal Loan', image: '/assets/icon-personal-exact.png', desc: 'Easy access to personal funds' },
+      { id: 'business-loan', name: 'Business Loan', image: '/assets/icon-business-exact.png', desc: 'Scale business ambitions' },
+      { id: 'mortgage-loan', name: 'Mortgage Loan', image: '/assets/icon-mortgage-exact.png', desc: 'Secured property financing' },
+      { id: 'working-capital', name: 'Working Capital', image: '/assets/icon-capital-exact.png', desc: 'OD / CC for your business' },
+      { id: 'car-ucl-loan', name: 'Car / UCL Loan', image: '/assets/icon-car-ucl-exact.png', desc: 'Drive your dream vehicle' },
+      { id: 'gold-loan', name: 'Gold Loan', image: '/assets/icon-gold-exact.png', desc: 'Instant cash against your gold' }
     ]
   },
   {

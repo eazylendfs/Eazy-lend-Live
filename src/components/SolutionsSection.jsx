@@ -14,37 +14,43 @@ const loanProducts = [
     id: 'home-loan',
     title: 'Home Loan',
     subtitle: 'Fulfill Your Dream of a Home',
-    image: '/assets/icon-home-hd.jpg',
+    image: '/assets/icon-home-exact.png',
   },
   {
     id: 'personal-loan',
     title: 'Personal Loan',
     subtitle: 'Easy Access to Personal Funds',
-    image: '/assets/icon-personal-laptop-hd.jpg',
+    image: '/assets/icon-personal-exact.png',
   },
   {
     id: 'business-loan',
     title: 'Business Loan',
     subtitle: 'Scale Your Business Ambitions',
-    image: '/assets/icon-business-hd.jpg',
+    image: '/assets/icon-business-exact.png',
   },
   {
     id: 'mortgage-loan',
     title: 'Mortgage Loan',
     subtitle: 'Secured Property Financing',
-    image: '/assets/icon-mortgage-hd.jpg',
+    image: '/assets/icon-mortgage-exact.png',
   },
   {
     id: 'working-capital',
     title: 'Working Capital',
     subtitle: 'OD / CC for Your Business',
-    image: '/assets/icon-capital-hd.jpg',
+    image: '/assets/icon-capital-exact.png',
   },
   {
-    id: 'cl-ucl',
-    title: 'CL / UCL',
-    subtitle: 'Credit Line & Unsecured Credit',
-    image: '/assets/icon-cl-ucl-hd.jpg',
+    id: 'car-ucl-loan',
+    title: 'Car / UCL Loan',
+    subtitle: 'Drive Your Dream Vehicle',
+    image: '/assets/icon-car-ucl-exact.png',
+  },
+  {
+    id: 'gold-loan',
+    title: 'Gold Loan',
+    subtitle: 'Instant Cash Against Your Gold',
+    image: '/assets/icon-gold-exact.png',
   },
 ];
 
@@ -99,7 +105,7 @@ const serviceModalDetails = {
     title: 'Home Loan',
     badge: 'PSU & Private Banks',
     subtitle: 'Fulfill your dream of a home • Complete details, criteria & documents',
-    image: '/assets/icon-home-hd.jpg',
+    image: '/assets/icon-home-exact.png',
     applyLabel: 'Apply for Home Loan',
     guidance: 'Need guidance? Our Puducherry advisors are ready to assist with full documentation.',
     benefits: [
@@ -130,7 +136,7 @@ const serviceModalDetails = {
     title: 'Personal Loan',
     badge: 'Instant Approval & Disbursal',
     subtitle: 'Easy access to personal funds • Complete details, criteria & documents',
-    image: '/assets/icon-personal-laptop-hd.jpg',
+    image: '/assets/icon-personal-exact.png',
     applyLabel: 'Apply for Personal Loan',
     guidance: 'Need funds quickly? Our Puducherry advisors are ready to assist with rapid approval.',
     benefits: [
@@ -159,7 +165,7 @@ const serviceModalDetails = {
     title: 'Business Loan',
     badge: 'Up to ₹1 Crore Collateral-Free',
     subtitle: 'Scale your business ambitions • Complete details, criteria & documents',
-    image: '/assets/icon-business-hd.jpg',
+    image: '/assets/icon-business-exact.png',
     applyLabel: 'Apply for Business Loan',
     guidance: 'Looking to expand? Our Puducherry advisors are ready to assist with customized business funding.',
     benefits: [
@@ -189,7 +195,7 @@ const serviceModalDetails = {
     title: 'Mortgage Loan',
     badge: 'Funding Up to 75% LTV',
     subtitle: 'Secured property financing • Complete details, criteria & documents',
-    image: '/assets/icon-mortgage-hd.jpg',
+    image: '/assets/icon-mortgage-exact.png',
     applyLabel: 'Apply for Mortgage Loan',
     guidance: 'Unlock property equity. Our Puducherry advisors are ready to assist with high-value mortgage financing.',
     benefits: [
@@ -219,7 +225,7 @@ const serviceModalDetails = {
     title: 'Working Capital',
     badge: 'OD / CC Facilities',
     subtitle: 'Fuel your daily business operations • Complete details, criteria & documents',
-    image: '/assets/icon-capital-hd.jpg',
+    image: '/assets/icon-capital-exact.png',
     applyLabel: 'Apply for Working Capital',
     guidance: 'Optimize business cash flow. Our Puducherry advisors are ready to assist with customized credit limits.',
     benefits: [
@@ -244,33 +250,59 @@ const serviceModalDetails = {
       'Property collateral documents or stock statements (as per lender requirement)'
     ]
   },
-  'cl-ucl': {
-    id: 'cl-ucl',
-    title: 'CL / UCL',
-    badge: 'Credit Line & Unsecured Credit',
-    subtitle: 'Instant revolving credit limits • Complete details, criteria & documents',
-    image: '/assets/icon-cl-ucl-hd.jpg',
-    applyLabel: 'Apply for CL / UCL',
-    guidance: 'Need flexible revolving credit? Our Puducherry advisors are ready to assist with quick CL / UCL approval.',
+  'car-ucl-loan': {
+    id: 'car-ucl-loan',
+    title: 'Car / UCL Loan',
+    badge: 'New & Used Car Financing',
+    subtitle: 'Drive your dream vehicle • Complete details, criteria & documents',
+    image: '/assets/icon-car-ucl-exact.png',
+    applyLabel: 'Apply for Car / UCL Loan',
+    guidance: 'Ready to hit the road? Our Puducherry advisors are ready to assist with fast auto & used car loan approvals.',
     benefits: [
-      'Revolving Credit Line (CL) & Unsecured Credit Line (UCL) options',
-      'Zero collateral required for eligible UCL business & professional limits',
-      'Draw funds anytime up to the approved limit and pay interest only on usage',
-      'Fast digital sanction with minimal documentation and flexible repayment'
+      'Up to 90% to 100% on-road financing for new cars & high LTV for used cars (UCL)',
+      'Attractive interest rates with flexible repayment tenure up to 7 years',
+      'Quick sanction & hassle-free RC hypothecation / transfer support',
+      'Coverage for private cars, SUVs & commercial passenger vehicles'
     ],
     eligibility: [
-      'MSMEs, traders, professionals & self-employed business owners',
-      'Minimum 2 years of stable business or professional track record',
-      'Healthy banking turnover and active current/savings account history',
-      'CIBIL score of 700+ preferred with clean repayment track'
+      'Salaried employees, self-employed professionals & business owners',
+      'Age between 21 and 65 years',
+      'Stable regular income with minimum 1-2 years employment/business vintage',
+      'Satisfactory CIBIL score for faster low-rate approval'
     ],
     documents: [
       'Basic KYC (Applicant & Co-applicant): Aadhaar, PAN',
-      'Bank account statement (last 6 to 12 months) - Current / Savings',
-      'Last 2 years ITR with computation & financials',
-      'GST registration certificate & GST returns (last 12 months)',
-      'Business registration / MSME Udyam Certificate',
+      'Income proof: Last 3 months payslips or last 2 years ITR with computation',
+      'Last 6 months bank account statement',
+      'Proforma invoice (for New Car) or RC Book & Insurance copy (for Used Car / UCL)',
       'Recent passport size photograph'
+    ]
+  },
+  'gold-loan': {
+    id: 'gold-loan',
+    title: 'Gold Loan',
+    badge: 'Instant Cash Against Gold',
+    subtitle: 'Quick funds in minutes • Complete details, criteria & documents',
+    image: '/assets/icon-gold-exact.png',
+    applyLabel: 'Apply for Gold Loan',
+    guidance: 'Need instant liquidity? Our Puducherry advisors connect you with trusted banks & NBFCs for safe gold loans.',
+    benefits: [
+      'Instant loan disbursal against gold ornaments & jewellery',
+      'Competitive per-gram valuation and low interest rates',
+      'Flexible repayment options (monthly interest, bullet, or EMI)',
+      '100% safe & insured vault custody with zero hidden charges'
+    ],
+    eligibility: [
+      'Any Indian resident aged 18 years and above',
+      'Salaried, self-employed, business owners, homemakers & farmers',
+      'No income proof or high CIBIL score mandatory',
+      'Gold ornaments of 18K to 22K purity'
+    ],
+    documents: [
+      'Aadhaar Card (Address & Identity proof)',
+      'PAN Card (for higher loan amounts)',
+      'Recent passport size photograph',
+      'Bank passbook / cancelled cheque (for direct account transfer)'
     ]
   },
   'health-insurance': {
