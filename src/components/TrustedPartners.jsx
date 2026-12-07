@@ -176,7 +176,7 @@ const insurancePartners = [
   
 ];
 
-// ================= 4. DSA PARTNERS (8 Distribution Partners) =================
+// ================= 4. DSA PARTNERS (7 Distribution Partners) =================
 const dsaPartners = [
   {
     id: 'rajalakshmi',
@@ -213,12 +213,6 @@ const dsaPartners = [
     name: 'Aadifidelis',
     category: 'DSA Partner',
     logoSrc: '/assets/partners/aadifidelis.svg'
-  },
-  {
-    id: 'starpowerz',
-    name: 'Starpowerz',
-    category: 'DSA Partner',
-    logoSrc: '/assets/partners/starpowerz.png'
   },
   {
     id: 'digi-loans',
