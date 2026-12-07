@@ -77,7 +77,7 @@ export default function AboutUs() {
             <div className="hidden lg:block w-[1px] h-14 bg-[#ebd4aa]/80 self-center mx-1 xl:mx-2 flex-shrink-0" />
 
             {/* ================= 4. RIGHT: Our Mission, Our Vision, Our Values ================= */}
-            <div className="lg:w-[38%] xl:w-[37%] px-4 sm:px-6 md:px-7 py-2.5 sm:py-3 lg:py-3 flex flex-col justify-center space-y-1.5 sm:space-y-2 relative z-10 border-t lg:border-t-0 border-gray-100/90">
+            <div className="lg:w-[38%] xl:w-[37%] px-4 sm:px-6 md:px-7 py-2.5 sm:py-3 lg:py-3 flex flex-col justify-center space-y-1.5 sm:space-y-2 relative z-10 border-t lg:border-t-0 border-gray-100/90 font-rosemary">
               
               {/* Item 1: Our Mission */}
               <div className="flex items-center gap-2.5">
@@ -85,10 +85,10 @@ export default function AboutUs() {
                   <Target className="w-3.5 h-3.5 text-[#004737]" />
                 </div>
                 <div className="flex flex-col min-w-0">
-                  <h3 className="text-[11.5px] sm:text-xs font-bold text-[#004737] leading-none mb-0.5">
+                  <h3 className="text-[12.5px] sm:text-[13.5px] font-bold text-[#004737] leading-none mb-0.5 tracking-wide">
                     Our Mission
                   </h3>
-                  <p className="text-[10px] sm:text-[11px] text-gray-600 leading-tight">
+                  <p className="text-[11px] sm:text-[12px] text-gray-600 leading-tight">
                     To make loans and insurance simple, accessible, and transparent for Our Clients.
                   </p>
                 </div>
@@ -100,10 +100,10 @@ export default function AboutUs() {
                   <Eye className="w-3.5 h-3.5 text-[#004737]" />
                 </div>
                 <div className="flex flex-col min-w-0">
-                  <h3 className="text-[11.5px] sm:text-xs font-bold text-[#004737] leading-none mb-0.5">
+                  <h3 className="text-[12.5px] sm:text-[13.5px] font-bold text-[#004737] leading-none mb-0.5 tracking-wide">
                     Our Vision
                   </h3>
-                  <p className="text-[10px] sm:text-[11px] text-gray-600 leading-tight">
+                  <p className="text-[11px] sm:text-[12px] text-gray-600 leading-tight">
                     To be a trusted financial partner for every individual and business across our region .
                   </p>
                 </div>
@@ -115,15 +115,13 @@ export default function AboutUs() {
                   <Users className="w-3.5 h-3.5 text-[#004737]" />
                 </div>
                 <div className="flex flex-col min-w-0">
-                  <h3 className="text-[11.5px] sm:text-xs font-bold text-[#004737] leading-none mb-0.5">
+                  <h3 className="text-[12.5px] sm:text-[13.5px] font-bold text-[#004737] leading-none mb-0.5 tracking-wide">
                     Our Values
                   </h3>
-                  <p className="text-[10px] sm:text-[11px] text-gray-600 leading-tight flex flex-wrap items-center gap-x-1.5">
+                  <p className="text-[11px] sm:text-[12px] text-gray-600 leading-tight flex flex-wrap items-center gap-x-1.5">
                     <span>Trust</span>
                     <span className="text-gray-300">|</span>
                     <span>Transparency</span>
-                 
-                    
                     <span className="text-gray-300">|</span>
                     <span>Long-term Support</span>
                   </p>

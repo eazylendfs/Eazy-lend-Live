@@ -75,6 +75,10 @@
   font-family: 'Caveat', 'Dancing Script', cursive;
 }
 
+.font-rosemary {
+  font-family: 'Rosemary', 'Samsung Rosemary', 'Itim', 'Patrick Hand', cursive, sans-serif;
+}
+
 @keyframes modalBackdropFadeIn {
   from {
     opacity: 0;
