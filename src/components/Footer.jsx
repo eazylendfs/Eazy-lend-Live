@@ -11,13 +11,13 @@ export default function Footer() {
         {/* 1. BRAND LOGO (Left) */}
         <a 
           href="#" 
-          className="flex-shrink-0 select-none flex items-center group py-0.5"
+          className="flex-shrink-0 select-none flex items-center group bg-white/95 hover:bg-white rounded-xl px-3 py-1.5 shadow-[0_4px_16px_rgba(255,255,255,0.18)] ring-1 ring-white/40 transition-all duration-200"
           title="Eazy Lend - Get loan, Buy insurance"
         >
           <img 
             src="/assets/logo.png" 
             alt="Eazy Lend - Get loan, Buy insurance" 
-            className="h-8 xs:h-9 sm:h-10 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+            className="h-7 xs:h-8 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
           />
         </a>
 
