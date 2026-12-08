@@ -8,7 +8,7 @@ export default function Footer() {
       {/* ================= EXACT HORIZONTAL FOOTER BAR (Exact Match to User Asset) ================= */}
       <div className="w-full max-w-[1720px] mx-auto px-3 sm:px-6 md:px-8 lg:px-10 py-3 sm:py-3.5 flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-3 xl:gap-4">
         
-        {/* 1. BRAND LOGO (Left) with White Brush Shade */}
+        {/* 1. BRAND LOGO (Left) with White Brush Shade a */}
         <a 
           href="#" 
           className="relative flex-shrink-0 select-none flex items-center justify-center group px-10 sm:px-14 py-4 sm:py-5"
