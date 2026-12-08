@@ -11,7 +11,7 @@ export default function Footer() {
         {/* 1. BRAND LOGO (Left) */}
         <a 
           href="#" 
-          className="flex-shrink-0 select-none flex items-center group bg-white/95 hover:bg-white rounded-xl px-3 py-1.5 shadow-[0_4px_16px_rgba(255,255,255,0.18)] ring-1 ring-white/40 transition-all duration-200"
+          className="flex-shrink-0 select-none flex items-center group rounded-full px-4 sm:px-5 py-1.5 border border-white/25 bg-gradient-to-r from-white/70 via-white/95 to-[#e2efe8]/85 backdrop-blur-sm shadow-[0_2px_14px_rgba(255,255,255,0.14)] hover:via-white transition-all duration-200"
           title="Eazy Lend - Get loan, Buy insurance"
         >
           <img 
