@@ -8,16 +8,22 @@ export default function Footer() {
       {/* ================= EXACT HORIZONTAL FOOTER BAR (Exact Match to User Asset) ================= */}
       <div className="w-full max-w-[1720px] mx-auto px-3 sm:px-6 md:px-8 lg:px-10 py-3 sm:py-3.5 flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-3 xl:gap-4">
         
-        {/* 1. BRAND LOGO (Left) */}
+        {/* 1. BRAND LOGO (Left) with White Brush Shade */}
         <a 
           href="#" 
-          className="flex-shrink-0 select-none flex items-center group rounded-full px-4 sm:px-5 py-1.5 border border-white/25 bg-gradient-to-r from-white/70 via-white/95 to-[#e2efe8]/85 backdrop-blur-sm shadow-[0_2px_14px_rgba(255,255,255,0.14)] hover:via-white transition-all duration-200"
+          className="relative flex-shrink-0 select-none flex items-center justify-center group px-10 sm:px-14 py-4 sm:py-5"
           title="Eazy Lend - Get loan, Buy insurance"
         >
+          <img
+            src="/assets/footer-logo-brush.png"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-fill scale-x-115 scale-y-140 pointer-events-none select-none"
+          />
           <img 
             src="/assets/logo.png" 
             alt="Eazy Lend - Get loan, Buy insurance" 
-            className="h-7 xs:h-8 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
+            className="relative z-10 h-7 xs:h-8 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
           />
         </a>
 
