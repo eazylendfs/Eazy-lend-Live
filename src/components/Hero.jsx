@@ -1,5 +1,5 @@
 import React from 'react';
-import { Phone, ArrowRight, Users, ShieldCheck, Headset } from 'lucide-react';
+import { Phone, ArrowRight, Users, ShieldCheck, Headset, Zap, Landmark, BadgePercent } from 'lucide-react';
 
 export default function Hero() {
   const scrollToConsultation = (e) => {
@@ -74,27 +74,33 @@ export default function Hero() {
             {/* 3 Inline Feature Badges */}
             <div className="mt-5 sm:mt-6 xl:mt-7 flex flex-wrap items-center gap-y-2.5 gap-x-3.5 sm:gap-x-5 lg:gap-x-6 xl:gap-x-7 text-[#004737]">
               <div className="flex items-center gap-2 xl:gap-2.5">
-                <Users className="w-5 h-5 sm:w-6 sm:h-6 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#137c2e] flex-shrink-0" strokeWidth={2.2} />
+                <div className="w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10 rounded-xl bg-[#e9f7ed] border border-[#cbe8d4] flex items-center justify-center text-[#0c7a2d] shadow-2xs flex-shrink-0">
+                  <Zap className="w-4 h-4 sm:w-[18px] sm:h-[18px] lg:w-5 lg:h-5 fill-[#0c7a2d]/20" strokeWidth={2.2} />
+                </div>
                 <span className="text-[11.5px] sm:text-xs lg:text-[13.5px] xl:text-[15px] font-bold leading-tight text-gray-900">
-                  Personalized<br className="hidden xs:inline" /> Guidance
+                  Quick &amp; Easy<br className="hidden xs:inline" /> Approval
                 </span>
               </div>
 
-              <div className="hidden xs:block w-[1px] h-7 sm:h-8 xl:h-9 bg-gray-400/70" />
+              <div className="hidden xs:block w-[1px] h-7 sm:h-8 xl:h-9 bg-gray-300/80" />
 
               <div className="flex items-center gap-2 xl:gap-2.5">
-                <ShieldCheck className="w-5 h-5 sm:w-6 sm:h-6 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#137c2e] flex-shrink-0" strokeWidth={2.2} />
+                <div className="w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10 rounded-xl bg-[#e9f7ed] border border-[#cbe8d4] flex items-center justify-center text-[#0c7a2d] shadow-2xs flex-shrink-0">
+                  <Landmark className="w-4 h-4 sm:w-[18px] sm:h-[18px] lg:w-5 lg:h-5" strokeWidth={2.2} />
+                </div>
                 <span className="text-[11.5px] sm:text-xs lg:text-[13.5px] xl:text-[15px] font-bold leading-tight text-gray-900">
-                  Transparent<br className="hidden xs:inline" /> Process
+                  Top Banks &amp;<br className="hidden xs:inline" /> NBFCs
                 </span>
               </div>
 
-              <div className="hidden xs:block w-[1px] h-7 sm:h-8 xl:h-9 bg-gray-400/70" />
+              <div className="hidden xs:block w-[1px] h-7 sm:h-8 xl:h-9 bg-gray-300/80" />
 
               <div className="flex items-center gap-2 xl:gap-2.5">
-                <Headset className="w-5 h-5 sm:w-6 sm:h-6 lg:w-7 lg:h-7 xl:w-8 xl:h-8 text-[#137c2e] flex-shrink-0" strokeWidth={2.2} />
+                <div className="w-8 h-8 sm:w-9 sm:h-9 lg:w-10 lg:h-10 rounded-xl bg-[#e9f7ed] border border-[#cbe8d4] flex items-center justify-center text-[#0c7a2d] shadow-2xs flex-shrink-0">
+                  <BadgePercent className="w-4 h-4 sm:w-[18px] sm:h-[18px] lg:w-5 lg:h-5" strokeWidth={2.2} />
+                </div>
                 <span className="text-[11.5px] sm:text-xs lg:text-[13.5px] xl:text-[15px] font-bold leading-tight text-gray-900">
-                  Support at<br className="hidden xs:inline" /> Every Step
+                  Best Interest<br className="hidden xs:inline" /> Rates
                 </span>
               </div>
             </div>
