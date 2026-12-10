@@ -222,7 +222,7 @@ const dsaPartners = [
   }
 ];
 
-// ====================== 5. PARTNER SECTIONS CONFIGURATION =================
+// ================= 5. PARTNER SECTIONS CONFIGURATION =================
 const partnerSections = [
   {
     id: 'banking-partners',
