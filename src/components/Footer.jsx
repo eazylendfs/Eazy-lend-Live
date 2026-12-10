@@ -8,9 +8,10 @@ export default function Footer() {
       {/* ================= EXACT HORIZONTAL FOOTER BAR (Exact Match to User Asset) ================= */}
       <div className="w-full max-w-[1720px] mx-auto px-3 sm:px-6 md:px-8 lg:px-10 py-3 sm:py-3.5 flex flex-col lg:flex-row items-center justify-between gap-4 lg:gap-3 xl:gap-4">
         
-        {/* 1. BRAND LOGO (Left) with White Brush Shade a */}
+        {/* 1. BRAND LOGO (Left) with White Brush Shade */}
         <a 
-          href="#" 
+          href="/" 
+          aria-label="Eazy Lend Home"
           className="relative flex-shrink-0 select-none flex items-center justify-center group px-10 sm:px-14 py-4 sm:py-5"
           title="Eazy Lend - Get loan, Buy insurance"
         >
@@ -18,11 +19,17 @@ export default function Footer() {
             src="/assets/footer-logo-brush.png"
             alt=""
             aria-hidden="true"
+            width="240"
+            height="82"
+            decoding="async"
             className="absolute inset-0 w-full h-full object-fill scale-x-115 scale-y-140 pointer-events-none select-none"
           />
           <img 
             src="/assets/logo.png" 
-            alt="Eazy Lend - Get loan, Buy insurance" 
+            alt="Eazy Lend - Loan Consultant and Insurance Advisor in Pondicherry" 
+            width="144"
+            height="36"
+            decoding="async"
             className="relative z-10 h-7 xs:h-8 sm:h-9 w-auto object-contain transition-transform duration-200 group-hover:scale-[1.02]"
           />
         </a>
@@ -31,23 +38,28 @@ export default function Footer() {
         <div className="hidden lg:block w-[1px] h-7 bg-white/25 flex-shrink-0" />
 
         {/* 2. CALL US */}
-        <a 
-          href="tel:9659590505" 
-          className="flex items-center gap-2.5 sm:gap-3 group select-none hover:opacity-90 transition-opacity flex-shrink-0"
-          title="Call Eazy Lend"
+        <div 
+          className="flex items-center gap-2.5 sm:gap-3 group select-none flex-shrink-0"
         >
-          <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-white flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform duration-200">
+          <a
+            href="tel:9659590505"
+            aria-label="Call Eazy Lend at 9659590505"
+            className="w-7 h-7 sm:w-8 sm:h-8 rounded-full border border-white flex items-center justify-center flex-shrink-0 group-hover:scale-105 transition-transform duration-200"
+            title="Call 9659590505"
+          >
             <Phone className="w-3.5 h-3.5 text-white fill-white -rotate-12" />
-          </div>
+          </a>
           <div className="flex flex-col text-left leading-tight">
             <span className="text-[10.5px] sm:text-[11px] text-white/80 font-normal">
               Call us
             </span>
             <span className="text-xs sm:text-[13px] font-bold text-white tracking-tight whitespace-nowrap">
-              9659590505 / 9585831478
+              <a href="tel:9659590505" className="hover:underline">9659590505</a>
+              <span className="mx-1 text-white/70">/</span>
+              <a href="tel:9585831478" className="hover:underline">9585831478</a>
             </span>
           </div>
-        </a>
+        </div>
 
         {/* Divider 2 */}
         <div className="hidden lg:block w-[1px] h-7 bg-white/25 flex-shrink-0" />
@@ -83,10 +95,10 @@ export default function Footer() {
             <span className="text-[10.5px] sm:text-[11px] text-white/80 font-normal">
               Our Office
             </span>
-            <span className="text-[11px] sm:text-xs font-semibold text-white/95 leading-snug">
+            <address className="not-italic text-[11px] sm:text-xs font-semibold text-white/95 leading-snug">
               No. 59, 1st Floor, Iyyanar Kovil Street,<br />
-              Delarshpet, Puducherry – 605009
-            </span>
+              Delarshpet, Puducherry (Pondicherry) – 605009
+            </address>
           </div>
         </div>
 
@@ -129,9 +141,22 @@ export default function Footer() {
 
       </div>
 
-      {/* Discrete Copyright Bottom Bar */}
-      <div className="w-full border-t border-white/10 py-1.5 text-center text-[10.5px] sm:text-[11px] text-white/50 select-none">
-        &copy; {new Date().getFullYear()} Eazy Lend. All Rights Reserved.
+      {/* Discrete Quick Links & Copyright Bottom Bar */}
+      <div className="w-full border-t border-white/10 py-2 px-3 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-[10.5px] sm:text-[11px] text-white/70 select-none">
+        <span>&copy; {new Date().getFullYear()} Eazy Lend • Loan &amp; Insurance Advisory, Puducherry.</span>
+        <nav aria-label="Footer Quick Links" className="flex flex-wrap items-center justify-center gap-x-3 gap-y-1 text-white/80">
+          <a href="#loan-solutions" className="hover:text-white transition-colors">Loans</a>
+          <span aria-hidden="true" className="text-white/30">•</span>
+          <a href="#insurance-solutions" className="hover:text-white transition-colors">Insurance</a>
+          <span aria-hidden="true" className="text-white/30">•</span>
+          <a href="#about-us" className="hover:text-white transition-colors">About Us</a>
+          <span aria-hidden="true" className="text-white/30">•</span>
+          <a href="#why-choose-us" className="hover:text-white transition-colors">Why Choose Us</a>
+          <span aria-hidden="true" className="text-white/30">•</span>
+          <a href="#partners" className="hover:text-white transition-colors">Partners</a>
+          <span aria-hidden="true" className="text-white/30">•</span>
+          <a href="#free-consultation" className="hover:text-white transition-colors">Consultation</a>
+        </nav>
       </div>
 
     </footer>

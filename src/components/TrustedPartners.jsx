@@ -302,7 +302,8 @@ export default function TrustedPartners({ className = '', centered = true }) {
                 >
                   <img
                     src={item.logoSrc}
-                    alt={item.name}
+                    alt={`${item.name} - Eazy Lend ${item.category}`}
+                    decoding="async"
                     className="max-h-[48px] sm:max-h-[54px] md:max-h-[56px] max-w-[90%] w-auto h-auto object-contain transition-transform duration-200 group-hover:scale-105"
                     loading="lazy"
                     onError={(e) => {

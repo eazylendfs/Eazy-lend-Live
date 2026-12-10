@@ -7,10 +7,13 @@ export default function Navbar() {
       <div className="w-full px-2.5 xs:px-3.5 sm:px-6 md:px-8 lg:px-12 py-2 sm:py-2.5 flex items-center justify-between gap-1.5 sm:gap-3">
         
         {/* Brand Logo (Left) */}
-        <a href="#" className="flex items-center select-none flex-shrink-0">
+        <a href="/" aria-label="Eazy Lend Home" className="flex items-center select-none flex-shrink-0">
           <img 
             src="/assets/logo.png" 
-            alt="Eazy Lend - Get loan, Buy insurance" 
+            alt="Eazy Lend - Loan Consultant and Insurance Advisor in Pondicherry" 
+            width="240"
+            height="60"
+            decoding="async"
             className="h-7 xs:h-8 sm:h-12 md:h-14 lg:h-15 w-auto object-contain"
           />
         </a>

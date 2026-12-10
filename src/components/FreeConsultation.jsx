@@ -164,8 +164,11 @@ export default function FreeConsultation() {
             {/* ================= 1. FAR LEFT: Advisor Photo ================= */}
             <div className="w-full lg:w-[17%] xl:w-[16%] 2xl:w-[15%] flex-shrink-0 relative bg-[#f3efe6]/40 min-h-[180px] sm:min-h-[200px] lg:min-h-full rounded-t-2xl lg:rounded-tr-none lg:rounded-l-2xl md:rounded-l-[28px] overflow-hidden flex items-end">
               <img 
-                src="/assets/consultation-advisor-hd.png" 
-                alt="Ashok - Managing Director & Financial Advisor" 
+                src="/assets/consultation-advisor-hd.jpg" 
+                alt="Ashok - Managing Director and Financial Consultant at Eazy Lend Pondicherry" 
+                width="560"
+                height="697"
+                decoding="async"
                 className="w-full h-full object-cover object-top select-none pointer-events-none"
                 loading="lazy"
               />
@@ -174,13 +177,13 @@ export default function FreeConsultation() {
             {/* ================= 2. LEFT-CENTER: "About Us" ================= */}
             <div className="w-full lg:w-[27%] xl:w-[27%] 2xl:w-[27%] p-4 sm:p-5 lg:p-4 xl:p-5 flex flex-col justify-center border-t lg:border-t-0 border-[#ede7dc]/60">
               {/* Heading */}
-              <h3 className="text-xl sm:text-2xl font-bold text-[#004737] tracking-tight mb-2 leading-tight">
+              <h2 className="text-xl sm:text-2xl font-bold text-[#004737] tracking-tight mb-2 leading-tight">
                 About Us
-              </h3>
+              </h2>
 
               {/* Description Paragraph */}
               <p className="text-[11.5px] sm:text-xs text-gray-600 leading-relaxed font-normal mb-3 max-w-md">
-                At Eazy Lend, we are committed to helping individuals and businesses achieve their financial goals with the right loan and insurance solutions. With expert guidance, transparent process, and dedicated support, we make your financial journey simple and stress-free.
+                At Eazy Lend in Pondicherry (Puducherry), we are committed to helping individuals and businesses achieve their financial goals with suitable loan and insurance options. With clear guidance, transparent process support, and dedicated documentation assistance, we make your journey simple and stress-free.
               </p>
 
               {/* Signature & Title */}
@@ -265,7 +268,10 @@ export default function FreeConsultation() {
                   {/* TATA AIA Life Insurance */}
                   <img 
                     src="/assets/partners/tata-aia-official.svg" 
-                    alt="TATA AIA Life Insurance" 
+                    alt="TATA AIA Life Insurance Authorized Advisor" 
+                    width="88"
+                    height="28"
+                    decoding="async"
                     className="h-6 sm:h-7 w-auto object-contain select-none"
                     loading="lazy"
                   />
@@ -278,7 +284,10 @@ export default function FreeConsultation() {
                   {/* TATA AIG Insurance */}
                   <img 
                     src="/assets/partners/tata-aig-badge.svg" 
-                    alt="TATA AIG Insurance" 
+                    alt="TATA AIG General Insurance Authorized Advisor" 
+                    width="36"
+                    height="36"
+                    decoding="async"
                     className="h-8 sm:h-9 w-auto object-contain select-none"
                     loading="lazy"
                   />
@@ -293,11 +302,11 @@ export default function FreeConsultation() {
                 
                 {/* Form Header */}
                 <div className="mb-2.5">
-                  <h4 className="text-base sm:text-lg font-bold text-[#004737] leading-tight">
+                  <h3 className="text-base sm:text-lg font-bold text-[#004737] leading-tight">
                     Get in Touch
-                  </h4>
+                  </h3>
                   <p className="text-[11px] sm:text-xs text-gray-600 leading-snug mt-0.5">
-                    Talk to our expert and find the right loan or insurance plan for you.
+                    Talk to our Pondicherry financial advisor and find a loan or insurance plan for your needs.
                   </p>
                 </div>
 
@@ -497,9 +506,9 @@ export default function FreeConsultation() {
                     <span className="inline-block text-[10px] font-bold uppercase tracking-wider text-[#004737] bg-white border border-[#cfe7d8] px-2.5 py-0.5 rounded-full mb-1.5 shadow-2xs">
                       Sent Successfully
                     </span>
-                    <h5 className="text-sm font-bold text-[#004737] mb-1">
+                    <h4 className="text-sm font-bold text-[#004737] mb-1">
                       Thank you, {formData.name}!
-                    </h5>
+                    </h4>
                     <p className="text-[11px] text-gray-600 max-w-xs mx-auto mb-3 leading-relaxed">
                       Your message has been sent successfully{formData.service ? <> for <span className="font-semibold text-[#004737]">{formData.service.name}</span></> : ''}. Our Puducherry advisor will call you at{' '}
                       <span className="font-bold text-[#004737]">+91 {formData.phone}</span> shortly.

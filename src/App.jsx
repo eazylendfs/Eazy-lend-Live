@@ -14,20 +14,22 @@ export default function App() {
       {/* 1. Header with Logo, Puducherry location, and Dual Phone Numbers */}
       <Navbar />
 
-      {/* 2. Hero Section with Exact Content Styling & Integrated Trust Badges */}
-      <Hero />
+      <main id="main-content" className="flex-1 flex flex-col">
+        {/* 2. Hero Section with Exact Content Styling & Integrated Trust Badges */}
+        <Hero />
 
-      {/* 3. Full-Width Product Solutions Section (Loan & Insurance) */}
-      <SolutionsSection />
+        {/* 3. Full-Width Product Solutions Section (Loan & Insurance) */}
+        <SolutionsSection />
 
-      {/* 4. About Us Section (Placed on top of Why Choose Us) */}
-      <AboutUs />
+        {/* 4. About Us Section (Placed on top of Why Choose Us) */}
+        <AboutUs />
 
-      {/* 5. Why Choose Us Section with Official Partner Logos */}
-      <WhyChooseUs />
+        {/* 5. Why Choose Us Section with Official Partner Logos */}
+        <WhyChooseUs />
 
-      {/* 6. Get a Free Consultation Section */}
-      <FreeConsultation />
+        {/* 6. Get a Free Consultation Section */}
+        <FreeConsultation />
+      </main>
 
       {/* 7. Luxury Footer with Golden Wave Accent */}
       <Footer />

@@ -193,8 +193,8 @@ const serviceModalDetails = {
   'mortgage-loan': {
     id: 'mortgage-loan',
     title: 'Mortgage Loan',
-    badge: 'Funding Up to 75% LTV',
-    subtitle: 'Secured property financing • Complete details, criteria & documents',
+    badge: 'Loan Against Property • Up to 75% LTV',
+    subtitle: 'Secured property financing (Loan Against Property) • Complete details, criteria & documents',
     image: '/assets/icon-mortgage-exact.png',
     applyLabel: 'Apply for Mortgage Loan',
     guidance: 'Unlock property equity. Our Puducherry advisors are ready to assist with high-value mortgage financing.',
@@ -832,7 +832,7 @@ export default function SolutionsSection() {
   };
 
   return (
-    <section className="w-full px-2.5 xs:px-3.5 sm:px-6 md:px-8 lg:px-10 xl:px-12 py-6 sm:py-8 md:py-10">
+    <section id="services" className="w-full px-2.5 xs:px-3.5 sm:px-6 md:px-8 lg:px-10 xl:px-12 py-6 sm:py-8 md:py-10 scroll-mt-20">
       <div className="w-full max-w-[1720px] mx-auto">
         
         {/* ================= 1. SECTION HEADER (Centered) ================= */}
@@ -843,7 +843,7 @@ export default function SolutionsSection() {
           {/* Golden accent dash */}
           <div className="w-10 h-[2.5px] bg-[#d97706] rounded-full mt-1.5 mb-1.5" />
           <p className="text-xs sm:text-[13px] md:text-sm text-gray-500 font-normal">
-            Complete financial solutions for every stage of life.
+            Complete loan assistance and insurance advisory in Pondicherry (Puducherry) for every stage of life.
           </p>
         </div>
 
@@ -861,7 +861,10 @@ export default function SolutionsSection() {
                 <div className="flex items-center gap-3">
                   <img 
                     src="/assets/header-loan-coins-hd.jpg" 
-                    alt="Loan Services" 
+                    alt="Loan Assistance Services in Pondicherry - Eazy Lend" 
+                    width="44"
+                    height="44"
+                    decoding="async"
                     className="w-9 h-9 sm:w-10 sm:h-10 md:w-11 md:h-11 object-contain flex-shrink-0 drop-shadow-2xs mix-blend-multiply" 
                   />
                   <div>
@@ -895,7 +898,16 @@ export default function SolutionsSection() {
                   return (
                     <div
                       key={item.id}
+                      role="button"
+                      tabIndex={0}
                       onClick={() => handleCardClick(item)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          handleCardClick(item);
+                        }
+                      }}
+                      aria-label={`${item.title} - ${item.subtitle}`}
                       className="group bg-white rounded-xl sm:rounded-2xl p-2.5 xs:p-3 sm:p-3 md:p-3.5 pt-3.5 pb-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-[#edebe7] hover:border-[#f3cca0] hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between text-center cursor-pointer min-h-[152px] xs:min-h-[160px] animate-in fade-in-50 duration-200 relative"
                       title={hasModal ? `Click to view ${item.title} details & documents` : `Learn more about ${item.title}`}
                     >
@@ -909,7 +921,10 @@ export default function SolutionsSection() {
                       <div className="w-full flex items-center justify-center h-14 xs:h-16 sm:h-18 mb-1.5">
                         <img
                           src={item.image}
-                          alt={item.title}
+                          alt={`${item.title} assistance in Pondicherry - Eazy Lend`}
+                          width="72"
+                          height="72"
+                          decoding="async"
                           className="max-h-full max-w-full object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-2xs"
                           loading="lazy"
                         />
@@ -945,7 +960,10 @@ export default function SolutionsSection() {
                 <div className="flex items-center gap-3">
                   <img 
                     src="/assets/header-insurance-shield-hd.jpg" 
-                    alt="Insurance Services" 
+                    alt="Insurance Advisory Services in Pondicherry - Eazy Lend" 
+                    width="44"
+                    height="44"
+                    decoding="async"
                     className="w-9 h-9 sm:w-10 sm:h-10 md:w-11 md:h-11 object-contain flex-shrink-0 drop-shadow-2xs mix-blend-multiply" 
                   />
                   <div>
@@ -979,7 +997,16 @@ export default function SolutionsSection() {
                   return (
                     <div
                       key={item.id}
+                      role="button"
+                      tabIndex={0}
                       onClick={() => handleCardClick(item)}
+                      onKeyDown={(e) => {
+                        if (e.key === 'Enter' || e.key === ' ') {
+                          e.preventDefault();
+                          handleCardClick(item);
+                        }
+                      }}
+                      aria-label={`${item.title} - ${item.subtitle}`}
                       className="group bg-white rounded-xl sm:rounded-2xl p-2.5 xs:p-3 sm:p-3 md:p-3.5 pt-3.5 pb-3 shadow-[0_2px_8px_rgba(0,0,0,0.04)] border border-[#edebe7] hover:border-[#f3cca0] hover:shadow-md transition-all duration-200 flex flex-col items-center justify-between text-center cursor-pointer min-h-[152px] xs:min-h-[160px] animate-in fade-in-50 duration-200 relative"
                       title={hasModal ? `Click to view ${item.title} details & documents` : `Learn more about ${item.title}`}
                     >
@@ -993,7 +1020,10 @@ export default function SolutionsSection() {
                       <div className="w-full flex items-center justify-center h-14 xs:h-16 sm:h-18 mb-1.5">
                         <img
                           src={item.image}
-                          alt={item.title}
+                          alt={`${item.title} plans in Pondicherry - Eazy Lend`}
+                          width="72"
+                          height="72"
+                          decoding="async"
                           className="max-h-full max-w-full object-contain transition-transform duration-200 group-hover:scale-105 drop-shadow-2xs"
                           loading="lazy"
                         />
@@ -1030,6 +1060,9 @@ export default function SolutionsSection() {
         >
           {/* Modal Container */}
           <div 
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="service-modal-title"
             className="w-full max-w-5xl xl:max-w-6xl bg-white rounded-2xl sm:rounded-3xl shadow-[0_25px_60px_-15px_rgba(0,71,55,0.4)] border border-[#ede7dc] overflow-hidden flex flex-col max-h-[94vh] animate-modal-content relative"
             onClick={(e) => e.stopPropagation()}
           >
@@ -1040,12 +1073,15 @@ export default function SolutionsSection() {
                   <img 
                     src={currentModalData.image} 
                     alt={currentModalData.title} 
+                    width="40"
+                    height="40"
+                    decoding="async"
                     className="max-h-full max-w-full object-contain drop-shadow-xs"
                   />
                 </div>
                 <div className="min-w-0">
                   <div className="flex items-center gap-2">
-                    <h3 className="text-base sm:text-xl md:text-2xl font-bold tracking-tight text-white leading-tight">
+                    <h3 id="service-modal-title" className="text-base sm:text-xl md:text-2xl font-bold tracking-tight text-white leading-tight">
                       {currentModalData.title}
                     </h3>
                     <span className="text-[9.5px] sm:text-[10px] font-bold uppercase tracking-wider bg-[#d97706] text-white px-2 py-0.5 rounded-full shadow-2xs">

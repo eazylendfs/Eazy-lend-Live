@@ -92,7 +92,7 @@ export default function WhyChooseUs() {
                 }`}
               >
                 {/* Circular Golden Border Icon */}
-                <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-[#c48318] flex items-center justify-center flex-shrink-0 bg-transparent">
+                <div aria-hidden="true" className="w-10 h-10 sm:w-11 sm:h-11 rounded-full border border-[#c48318] flex items-center justify-center flex-shrink-0 bg-transparent">
                   {item.icon}
                 </div>
 

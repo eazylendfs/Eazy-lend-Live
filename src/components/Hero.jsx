@@ -64,9 +64,8 @@ export default function Hero() {
             </h1>
 
             {/* Subtitle */}
-
             <p className="text-[13px] xs:text-sm sm:text-[15px] lg:text-[17px] xl:text-[19px] text-gray-800 font-semibold leading-snug mt-5 sm:mt-6 xl:mt-7 max-w-[580px]">
-              Find the right loan and insurance solutions for your goals, with guidance you can trust.
+              Your trusted loan consultant &amp; insurance advisor in Pondicherry (Puducherry) — transparent guidance tailored to your financial goals.
             </p>
 
 
@@ -135,7 +134,11 @@ export default function Hero() {
         <div className="relative w-full lg:w-[52%] xl:w-[52%] h-60 xs:h-72 sm:h-80 md:h-96 lg:h-full overflow-hidden bg-white">
           <img
             src="/assets/hero-office-exact.jpg"
-            alt="Eazy Lend Office"
+            alt="Eazy Lend financial consultancy office in Delarshpet, Puducherry displaying loan and insurance services"
+            width="1024"
+            height="768"
+            fetchPriority="high"
+            decoding="async"
             className="w-full h-full object-cover object-center block select-none [mask-image:linear-gradient(to_bottom,transparent_0%,black_14%)] lg:[mask-image:linear-gradient(to_right,transparent_0%,black_18%)]"
             loading="eager"
           />

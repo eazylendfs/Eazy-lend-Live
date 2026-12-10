@@ -44,7 +44,10 @@ export default function AboutUs() {
             <div className="lg:w-[26%] xl:w-[25%] flex-shrink-0 relative overflow-hidden flex items-center justify-center bg-gradient-to-r from-[#f7fbf8] to-white lg:bg-none">
               <img 
                 src="/assets/about-plant-coins-hd.jpg" 
-                alt="Eazy Lend Financial Growth - Investment and Savings" 
+                alt="Eazy Lend Pondicherry loan assistance, financial growth and insurance planning" 
+                width="760"
+                height="424"
+                decoding="async"
                 className="w-full h-28 xs:h-32 sm:h-36 lg:h-full object-cover lg:object-left object-center [mask-image:linear-gradient(to_bottom,black_82%,transparent_100%)] lg:[mask-image:linear-gradient(to_right,black_86%,transparent_100%)] select-none pointer-events-none"
                 loading="lazy"
               />
@@ -68,8 +71,7 @@ export default function AboutUs() {
 
               {/* Subtext */}
               <p className="text-[11.5px] sm:text-xs md:text-[12.5px] text-gray-700 leading-snug font-normal max-w-xl">
-                <strong className="text-[#004737] font-bold">Eazy Lend</strong> is a customer- financial services platform, 
-               facilitate  individuals and businesses access the right loan and insurance solutions with ease, transparency, and expert support.
+                <strong className="text-[#004737] font-bold">Eazy Lend</strong> is a customer-focused loan consultancy and financial services platform in Pondicherry (Puducherry), helping individuals and businesses access suitable loan and insurance solutions with clear eligibility guidance, documentation support, and dedicated assistance.
               </p>
             </div>
 
@@ -104,7 +106,7 @@ export default function AboutUs() {
                     Our Vision
                   </h3>
                   <p className="text-[11px] sm:text-[12px] text-gray-600 leading-tight">
-                    To be a trusted financial partner for every individual and business across our region .
+                    To be a trusted financial partner for every individual and business across Pondicherry and our region.
                   </p>
                 </div>
               </div>
